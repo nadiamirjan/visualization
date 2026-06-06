@@ -10,7 +10,14 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
+      For the good example, I used the following bubble chart: https://datavizproject.com/data-type/bubble-chart/. 
+      I thought this was a good visualization as it can communiacte multiple variables while also being undesrtandable. Also, aesthetically, it is quite easy to look at and to understand, making it useful when the purpose of the graph is to compare or show relationships between variables (supported by lesson 1)
+      It is also easy to undesrtand if there is clustering in the chart, or if there are outliers or patterns easily, connecting to the idea that right visualization depends on the purpose.
+
+      Bad: https://datavizproject.com/data-type/compound-bubble-and-pie-chart/
+      I chose the compund bubble and pie chart as the bad example as it shows to many competing visualizations as once. The individual must interpret multiple relationships or encodings at the same time. This eincludes the circle size, pie segments in each circle, x-position, and y-position. This makes it harder to understand the main message quickly. Aesthetically, the chart can be seen as too crowded, especially is there are too many bubbles or too many categories inside each pie. Accuracy is also comprimised due to the addition of pie slicse, making it harder to compare values.
+
+
 
 
 
@@ -21,7 +28,10 @@
       ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
+            Good example: To improve upon it if I am using it in my own work, I can include axis labels, lelgens and acessible colour choices. I should also consider how this may look like if being printed on black and white. Such immprovements would allow for the visualization to be easier to interpret.
+
+            Bad example: To improve upon this, the information can be seperated into two charts. Second, there should be a reduction in the number of variables, making it easier to understand and more aesthetically pleasing.  
+
 
 
 
